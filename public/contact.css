@@ -1,0 +1,145 @@
+/* Contact page only. Shared styles (header, footer, .wrap, .btn, .eyebrow) live in style.css */
+
+/* active link in navbar */
+.links a[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); }
+
+/* ---------- intro ---------- */
+.page-intro {
+  padding: 80px 0 64px;
+  border-bottom: 1px solid var(--line);
+  animation: rise .7s ease both;
+}
+.page-title {
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  line-height: 1.12;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  max-width: 720px;
+  margin-bottom: 18px;
+}
+.page-lead { color: var(--muted); font-size: 1.05rem; max-width: 560px; }
+
+/* ---------- layout ---------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 72px;
+  padding: 64px 0 88px;
+}
+
+/* ---------- details ---------- */
+.details { min-width: 0; }
+.detail { padding: 18px 0; border-top: 1px solid var(--line); }
+.detail:nth-of-type(5) { border-bottom: 1px solid var(--line); }
+.detail small {
+  display: block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.72rem; color: var(--muted);
+  text-transform: uppercase; letter-spacing: 0.08em;
+  margin-bottom: 3px;
+}
+.detail a, .detail span {
+  font-weight: 600; font-size: 1.02rem;
+  word-break: break-word;
+}
+.detail a { transition: color .2s; }
+.detail a:hover { color: var(--accent); }
+.resume-row { margin-top: 32px; }
+
+/* ---------- form ---------- */
+.form-wrap { min-width: 0; }
+
+.notice {
+  padding: 14px 18px;
+  margin-bottom: 24px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: rgba(79, 179, 165, 0.08);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+.notice[hidden] { display: none; }
+.notice-error {
+  border-color: #E5736B;
+  background: rgba(229, 115, 107, 0.08);
+}
+
+/* spam trap: real users ko dikhta nahi */
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px; height: 1px;
+  opacity: 0;
+}
+
+.form {
+  padding: 32px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.field { margin-bottom: 22px; }
+.field label {
+  display: block;
+  font-size: 0.85rem; font-weight: 600;
+  margin-bottom: 8px;
+}
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 13px 14px;
+  font-family: inherit; font-size: 0.97rem;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+.field textarea { resize: vertical; min-height: 140px; }
+.field input::placeholder,
+.field textarea::placeholder { color: #566273; }
+.field input:focus,
+.field textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(79, 179, 165, 0.15);
+}
+.form .btn { width: 100%; cursor: pointer; font-family: inherit; }
+
+/* ---------- motion ---------- */
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .page-intro { animation: none; } }
+
+/* ---------- responsive ---------- */
+@media (max-width: 900px) {
+  .contact-grid { grid-template-columns: 1fr; gap: 48px; padding: 48px 0 64px; }
+}
+@media (max-width: 620px) {
+  .page-intro { padding: 56px 0 44px; }
+  .form { padding: 22px 18px; }
+}
+
+/* ---------- email card (replaces form) ---------- */
+.mail-card {
+  align-self: start;
+  padding: 40px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.mail-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem; color: var(--accent);
+  margin-bottom: 12px;
+}
+.mail-card h2 { font-size: 1.7rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
+.mail-card p:not(.mail-label):not(.mail-addr) { color: var(--muted); margin-bottom: 28px; max-width: 420px; }
+.mail-addr {
+  margin-top: 18px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.82rem; color: var(--muted);
+  word-break: break-all;
+}
+@media (max-width: 620px) {
+  .mail-card { padding: 28px 22px; }
+}

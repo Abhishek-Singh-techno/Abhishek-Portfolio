@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Abhishek Singh</title>
+  <meta name="description" content="Projects by Abhishek Singh: DevGenius AI code generator and a Simon Says memory game.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/projects.css">
+</head>
+<body>
+
+  <header>
+    <div class="wrap nav">
+      <a href="/" class="brand">abhishek<b>.</b>dev</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu"><label for="nav-toggle" class="burger" aria-hidden="true"><span></span><span></span><span></span></label><ul class="links">
+        <li><a href="/">Home</a></li><li><a href="/about">About</a></li>
+        <li><a href="/skills">Skills</a></li>
+        <li><a href="/experience">Experience</a></li>
+        <li><a href="/projects" aria-current="page">Projects</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <div class="page-intro">
+    
+      <h1 class="page-title">Things I've built on my own, from a browser game to an AI code generator.</h1>
+      <p class="page-lead">
+        Each one taught me something different. Here is what they do, how they're built,
+        and where to try them.
+      </p>
+    </div>
+
+
+     <!-- ===== Project: WanderLust ===== -->
+<article class="project">
+  <div class="project-text">
+    <h2>WanderLust: Airbnb-style Stay Booking App</h2>
+    <p class="project-desc">
+      A full-stack app where users list properties, upload photos and review stays, with every listing shown on a map.
+    </p>
+
+    <ul class="points">
+      <li><strong>Handles accounts securely</strong> with login and signup through Passport, so only a listing's owner can edit or delete it.</li>
+      <li><strong>Stores photos in the cloud</strong> with Cloudinary uploads, and shows each location on a Mapbox map.</li>
+      <li><strong>Validates everything</strong> on the server with Joi, adds reviews and ratings, and runs on MongoDB Atlas, deployed on Render.</li>
+    </ul>
+
+    <ul class="tech">
+      <li>Node.js</li>
+      <li>Express</li>
+      <li>MongoDB Atlas</li>
+      <li>EJS</li>
+      <li>Passport</li>
+      <li>Cloudinary</li>
+      <li>Mapbox</li>
+      <li>Render</li>
+    </ul>
+
+    <div class="links-row">
+      <a href="https://wanderlust-e34j.onrender.com/listings" class="btn btn-fill" target="_blank" rel="noopener">Live demo ↗</a>
+      <a href="https://github.com/Abhishek-Singh-techno/Wanderlust" class="btn btn-line" target="_blank" rel="noopener">View code ↗</a>
+    </div>
+  </div>
+
+  <div class="shot">
+    <span class="shot-label">screenshot</span>
+    <img src="/images/wanderlust.png" alt="WanderLust screenshot" onerror="this.remove()">
+  </div>
+</article>
+
+    <!-- ===== Project 1 ===== -->
+    <article class="project">
+      <div class="project-text">
+        
+        <h2>DevGenius AI: Code Generator</h2>
+        <p class="project-desc">
+          An AI tool that turns a plain-text description of a UI into working code, with a
+          live preview next to it.
+        </p>
+
+        <ul class="points">
+          <li><strong>Generates</strong> HTML, CSS or Tailwind code from text, with live preview and a copy button.</li>
+          <li><strong>Keeps the API key private</strong> through a Netlify Functions backend, so the Gemini key never reaches the browser.</li>
+          <li><strong>Handles failures</strong> with error handling and timeouts, and auto-deploys through GitHub and Netlify.</li>
+        </ul>
+
+        <ul class="tech">
+          <li>React</li>
+          <li>Netlify Functions</li>
+          <li>Gemini API</li>
+          <li>GitHub</li>
+          <li>Netlify</li>
+        </ul>
+
+        <div class="links-row">
+          <!-- apna live link yahan daalo -->
+          <a href="https://fanciful-cupcake-bf7a2d.netlify.app/" class="btn btn-fill" target="_blank" rel="noopener">Live demo ↗</a>
+          <!-- apna GitHub repo link yahan daalo -->
+          <a href="https://github.com/Abhishek-Singh-techno/DevGenius-AI-Code-Generator" class="btn btn-line" target="_blank" rel="noopener">View code ↗</a>
+        </div>
+      </div>
+
+      <div class="shot">
+        <span class="shot-label">screenshot</span>
+        <!-- screenshot ko public/images/devgenius.png naam se rakho -->
+        <img src="/images/devgenius.png" alt="DevGenius AI screenshot" onerror="this.remove()">
+      </div>
+    </article>
+
+
+    <article class="project">
+  <div class="project-text">
+    <h3>Weather App</h3>
+    <p class="project-desc">
+      A React weather app that shows live conditions for any city, using a public weather API.
+    </p>
+    <ul class="points">
+      <li><strong>Built</strong> with React and Vite, fetching real-time data from the OpenWeatherMap API.</li>
+      <li><strong>Handled</strong> loading states and invalid city names with clear error messages.</li>
+      <li><strong>Deployed</strong> on Netlify, with the API key stored in environment variables.</li>
+    </ul>
+    <p class="tech">React · Vite · JavaScript · Netlify</p>
+    <div class="links-row">
+      <a class="btn btn-fill" href="https://silly-sorbet-3363ba.netlify.app/" target="_blank">Live demo</a>
+      <a class="btn btn-line" href="https://github.com/Abhishek-Singh-techno/React-Weather-App" target="_blank">GitHub</a>
+    </div>
+  </div>
+  <div class="shot">
+    <img src="/images/weather.png" alt="Weather App screenshot" onerror="this.remove()">
+  </div>
+</article>
+
+    <!-- ===== Project 2 ===== -->
+    <article class="project">
+      <div class="project-text">
+        
+        <h2>Simon Says Game</h2>
+        <p class="project-desc">
+          An interactive memory game where the player repeats a growing sequence of
+          colours. Built with plain HTML, CSS and JavaScript, and deployed live.
+        </p>
+
+        <ul class="points">
+          <li><strong>Plays like the original:</strong> the sequence grows each level, with game-over and restart logic.</li>
+          <li><strong>Game logic from scratch</strong> using JavaScript arrays, event listeners and DOM manipulation to generate random sequences and check the player's input.</li>
+          <li><strong>Responsive UI</strong> with CSS and button flash animations, working on both desktop and mobile.</li>
+        </ul>
+
+        <ul class="tech">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+
+        <div class="links-row">
+          <!-- apna live link yahan daalo -->
+          <a href="https://voluble-torte-32f36e.netlify.app/" class="btn btn-fill" target="_blank" rel="noopener">Live demo ↗</a>
+          <!-- apna GitHub repo link yahan daalo -->
+          <a href="https://github.com/Abhishek-Singh-techno/Simon-Says-Game" class="btn btn-line" target="_blank" rel="noopener">View code ↗</a>
+        </div>
+      </div>
+
+      <div class="shot">
+        <span class="shot-label">screenshot</span>
+        <!-- screenshot ko public/images/simon-says.png naam se rakho -->
+        <img src="/images/simon-says.png" alt="Simon Says game screenshot" onerror="this.remove()">
+      </div>
+    </article>
+
+   
+
+    <div class="cta">
+      <div>
+        <h2>There's more on GitHub.</h2>
+        <p>Smaller experiments and practice projects live there. Or just say hello.</p>
+      </div>
+      <div class="actions">
+        <a href="https://github.com/Abhishek-Singh-techno" class="btn btn-fill" target="_blank" rel="noopener">Open GitHub ↗</a>
+        <a href="/contact" class="btn btn-line">Get in touch</a>
+      </div>
+    </div>
+
+  </main>
+
+  <div class="strip">
+    <div class="wrap">
+      <span>abhishekvishen08@gmail.com</span>
+      <nav>
+        <a href="https://github.com/Abhishek-Singh-techno" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/abhishek-singh-307162306" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:abhishekvishen08@gmail.com">Email</a>
+      </nav>
+    </div>
+  </div>
+
+</body>
+</html>
