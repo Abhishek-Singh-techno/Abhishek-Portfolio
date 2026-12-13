@@ -1,6 +1,6 @@
 # Abhishek Singh | Portfolio
 
-Personal portfolio website built with Node.js, Express and EJS.
+Personal portfolio website 
 
 **Live:** https://your-site.onrender.com
 
